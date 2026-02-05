@@ -1,0 +1,657 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* common style */
+a {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500 !important;
+    font-style: normal;
+    text-decoration: none;
+
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Sansita Swashed", system-ui;
+}
+
+/* header section */
+header {
+    background: url("./images/bg\ img.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    background-position: center;
+
+    /* view to height */
+}
+
+/* Media query for header section */
+
+@media (max-width:1000px) {
+    header {
+        height: 70vh;
+    }
+}
+
+/* navbar */
+.navbar {
+    padding: 20px 0px;
+}
+
+.navbar img {
+    margin-left: 40px;
+}
+
+.collapse {
+    margin-left: 70px;
+}
+
+.navbar a {
+    color: white !important;
+    font-size: 18px !important;
+    padding: 0px 15px !important;
+}
+
+.navbar .active {
+    color: #E9BD8C !important;
+}
+
+.navbar i,
+.navbar span {
+    color: white;
+    font-size: 30px;
+}
+
+/* Banner section */
+.banner {
+    padding: 60px 0px;
+}
+
+.banner span {
+    color: #E9BD8C;
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.banner h1 {
+    color: #F5F5F5;
+    font-size: 50px;
+    max-width: 80%;
+}
+
+.banner button {
+    border: none;
+    border-radius: 15px;
+    padding: 12px 15px;
+    color: white;
+    background-color: #933C24;
+    font-size: 20px;
+}
+
+.banner a {
+    font-size: 18px;
+    color: #E9BD8C;
+}
+
+.banner i {
+    color: #F5F5F5;
+}
+
+.banner .row>.col-md-6:nth-child(1)>div {
+    margin-top: 80px;
+}
+
+/* Media query for banner section */
+
+@media (max-width:990px) {
+    .banner h1 {
+        font-size: 40px;
+    }
+
+}
+
+@media (max-width:780px) {
+    .banner h1 {
+        font-size: 30px;
+        max-width: 50%;
+    }
+
+}
+
+@media (max-width:576px) {
+    .banner {
+        padding: 60px 30px;
+    }
+
+}
+
+@media (max-width:430px) {
+    .banner {
+        padding: 30px 20px;
+
+    }
+
+    .banner h1 {
+        font-size: 25px;
+    }
+
+    .banner .row>.col-md-6:nth-child(1)>div {
+        margin-top: 50px;
+    }
+
+}
+
+/* Product section */
+.Products {
+    padding: 60px 0px;
+}
+
+.Products .col-md-4>.Products-card {
+    background: url("./images/box.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: center;
+    height: 75vh;
+    color: white;
+    border-radius: 20px;
+    padding: 50px 35px;
+
+
+}
+
+.Products h1 {
+    margin-bottom: 50px;
+
+}
+
+.Products .row .col-md-4 .Products-card img {
+    width: 90%;
+}
+
+.Products .row>.col-md-4:nth-child(3)>.Products-card>div:nth-child(2) {
+    margin-top: 50px;
+}
+
+.Products .row>.col-md-4:nth-child(4)>.Products-card>div:nth-child(2) {
+    margin-top: 60px;
+}
+
+.Products-card {
+    padding: 10px;
+}
+
+.Products-card>div {
+    width: 100%;
+}
+
+.Products .col-md-4 span {
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.Products .col-md-4 i {
+    font-size: 20px;
+    color: white;
+}
+
+.Products .col-md-4 p {
+    margin-top: 10px;
+    font-size: 20px;
+    max-width: 50%;
+}
+
+.Products .col-md-4 button {
+    background-color: #933C24;
+    color: white;
+    padding: 10px 10px;
+    border: none;
+    border-radius: 3px;
+    font-size: 20px;
+}
+
+/* Media query for Product section */
+@media (max-width:1500px) {
+    .Products .row .col-md-4 .Products-card img {
+        width: 80%;
+        margin-top: 30px;
+    }
+
+    .Products .row .col-md-4 .d-flex {
+        padding: 0px 25px;
+    }
+
+}
+
+@media (max-width:990px) {
+    .Products .col-md-4 .Products-card {
+        height: 45vh;
+        margin-bottom: 20px;
+        padding: 0px 15px;
+
+    }
+
+    .Products .col-md-4 p {
+        font-size: 15px;
+        max-width: 50%;
+    }
+
+}
+
+@media (max-width:576px) {
+    .Products .col-md-4>.Products-card {
+        display: flex;
+        flex-direction: column;
+        height: 60vh;
+        align-items: center
+    }
+
+    .Products .row .col-md-4 .Products-card img {
+        width: 50%;
+    }
+
+    .Products .row .col-md-4 .Products-card .d-flex {
+        padding: 0px 90px;
+    }
+
+}
+
+@media (max-width:500px) {
+    .Products .row .col-md-4 .Products-card {
+        height: 50vh;
+    }
+
+}
+
+@media (max-width:470px) {
+    .Products .row .col-md-4 .Products-card {
+        height: 45vh;
+    }
+
+    .Products .row .col-md-4 .Products-card .d-flex {
+        padding: 0px 40px;
+    }
+
+    .Products .col-md-4 p {
+        font-size: 15px;
+        max-width: 50%;
+    }
+
+
+}
+
+/* Offer Section */
+.Offer {
+    background: url("./images/Rectangle\ 45.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 60vh;
+    background-position: center;
+    padding: 60px 0px;
+
+}
+
+.Offer .Offer-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #933C24;
+    gap: 10px;
+}
+
+.Offer p {
+    font-size: 18px;
+    width: 30%;
+    text-align: center;
+    color: black;
+
+}
+
+.Offer button {
+    background-color: #933C24;
+    color: white;
+    padding: 10px 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+
+}
+
+/* Media query for Offer Section */
+@media (max-width:1000px) {
+    .Offer {
+        height: 50vh;
+    }
+
+    .Offer p {
+        font-size: 15px;
+        width: 40%;
+    }
+}
+
+@media (max-width:760px) {
+    .Offer p {
+        font-size: 15px;
+        width: 50%;
+    }
+}
+
+@media (max-width:650px) {
+    .Offer {
+        height: 40vh;
+    }
+
+    .Offer h1 {
+        font-size: 25px;
+    }
+
+    .Offer .Offer-card {
+        display: flex;
+        gap: 5px;
+    }
+
+    .Offer button {
+        font-size: 15px;
+        padding: 5px 5px;
+    }
+}
+
+@media (max-width:500px) {
+    .Offer {
+        height: 40vh;
+
+    }
+
+    .Offer h1 {
+        font-size: 20px;
+    }
+
+    .Offer .Offer-card {
+        display: flex;
+        gap: 2px;
+    }
+
+    .Offer button {
+        font-size: 15px;
+        padding: 5px 5px;
+    }
+
+    .Offer p {
+        font-size: 12px;
+        width: 50%;
+    }
+
+}
+
+/* Explore Section */
+.Explore {
+    padding: 60px 0px;
+}
+
+.Explore h1 {
+    margin-bottom: 40px;
+}
+
+.Explore .row>.col-md-4 img {
+    width: 90%
+}
+
+.Explore nav {
+    margin-bottom: 60px;
+}
+
+.Explore nav a {
+    padding: 0px 10px;
+    color: black;
+    font-weight: 500;
+}
+
+.Explore .row>.col-md-4 {
+    padding: 10px 0px;
+
+}
+
+/* Media query for Explore section */
+@media (max-width:580px) {
+    .Explore .row>.col-md-4 img {
+        margin-left: 20px;
+    }
+
+}
+
+/* About Section */
+.About {
+    background: url("./images/Rectangle\ 41.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 60vh;
+    background-position: center;
+    padding: 60px 0px;
+
+}
+
+.About .About-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    gap: 10px;
+}
+
+.About p {
+    font-size: 18px;
+    width: 30%;
+    text-align: center;
+
+}
+
+.About button {
+    background-color: #933C24;
+    color: white;
+    padding: 10px 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+
+}
+
+/* Media query for About section */
+@media (max-width:980px) {
+    .About p {
+        font-size: 15px;
+        width: 40%;
+    }
+
+    .About {
+        height: 50vh;
+    }
+}
+
+@media (max-width:700px) {
+    .About p {
+        font-size: 12px;
+        width: 40%;
+    }
+
+    .About {
+        height: 40vh;
+    }
+}
+
+@media (max-width:600px) {
+    .About p {
+        font-size: 12px;
+        width: 40%;
+    }
+
+    .About {
+        height: 40vh;
+    }
+
+    .About .About-card {
+        gap: 5px;
+    }
+
+}
+
+/* Feature section */
+.Feature {
+    padding: 60px 0px;
+}
+
+.Feature .row h1 {
+    margin-bottom: 60px;
+}
+
+.Feature .row .col-md-4 .Feature-card img {
+    width: 100%;
+}
+
+.Feature .row .col-md-4 .Feature-card .d-flex span {
+    font-size: 25px;
+    font-weight: 500;
+}
+.Feature .row .col-md-4 .Feature-card>div{
+    margin-top: 20px;
+}
+
+/* Mediaquery for Feature Section */
+@media (max-width:770px) {
+    .Feature .row .col-md-4 .Feature-card>div{
+    margin-bottom: 30px;
+}
+
+    
+}
+
+
+/* Footer section */
+footer {
+    background-image: url("./images/Rectangle\ 75.png");
+    height: 80vh;
+    padding: 50px 0px;
+
+}
+
+footer .d-flex {
+    color: #E9BD8D;
+}
+
+footer img {
+    margin-right: 15px;
+}
+
+footer span {
+    font-size: 23px;
+    font-weight: 500;
+    margin-right: 40px;
+}
+
+footer .row h1 {
+    color: #E9BD8D;
+    font-size: 30px;
+    font-weight: 600;
+    font-style: normal;
+    margin-top: 30px;
+}
+
+footer .row nav a {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 5px 0px;
+}
+
+footer .row span {
+    color: white;
+}
+
+footer .row p {
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+footer .copyrights {
+    margin-top: 60px;
+    margin-left: 30%;
+    text-align: center;
+}
+
+/* Media query for footer section */
+@media (max-width:1000px) {
+    footer .row>.col-md-4:nth-child(3) span {
+        font-size: 15px;
+    }
+
+    footer .row>.col-md-4:nth-child(3) p {
+        font-size: 15px;
+    }
+
+    footer .row>.col-md-4:nth-child(3) img {
+        width: 25%;
+    }
+}
+
+@media (max-width:770px) {
+    footer {
+        height: 100vh;
+        padding: 40px 0px;
+    }
+
+    footer .row>.col-md-4:nth-child(3) img {
+        width: 20%;
+    }
+
+    footer .copyrights {
+        margin-left: 30px;
+    }
+
+    footer .icons img {
+        width: 40px;
+        margin-right: 5px;
+    }
+
+    footer .icons span {
+        margin-right: 20px;
+    }
+}
+
+@media (max-width:580px) {
+    footer {
+        height: 120vh;
+        padding: 30px 0px;
+    }
+
+    footer .row>.col-md-4 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    footer .icons img {
+        width: 20px;
+        margin-right: 5px;
+    }
+
+    footer .copyrights {
+        width: 60%;
+        margin-left: 70px;
+    }
+
+}
+
+@media (max-width:430px) {
+    footer .icons span {
+        display: none;
+    }
+
+}
